@@ -1,0 +1,31 @@
+{
+  "hosting": {
+    "source": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "frameworksBackend": {
+      "region": "us-central1"
+    },
+    "rewrites": [
+      {
+        "source": "**",
+        "function": "server"
+      }
+    ],
+    "targets": {
+      "production": {
+        "hosting": {
+          "websapmaxdigital": {}
+        }
+      },
+      "staging": {
+        "hosting": {
+          "websapmaxdigital-staging": {}
+        }
+      }
+    }
+  }
+}

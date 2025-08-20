@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "websapmaxdigital",
+    "staging": "websapmaxdigital-staging",
+    "production": "websapmaxdigital"
+  }
+}
